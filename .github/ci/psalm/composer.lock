@@ -3468,12 +3468,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "bf6828890dd25f40c85809698d2226aea034c6a0"
+                "reference": "c8532d1fc08e3787832e46914f1f54abeccd104d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/bf6828890dd25f40c85809698d2226aea034c6a0",
-                "reference": "bf6828890dd25f40c85809698d2226aea034c6a0",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/c8532d1fc08e3787832e46914f1f54abeccd104d",
+                "reference": "c8532d1fc08e3787832e46914f1f54abeccd104d",
                 "shasum": ""
             },
             "require": {
@@ -3572,8 +3572,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-11T17:26:54+00:00",
-            "published-time": "2026-12-11T17:27:00+00:00"
+            "time": "2026-12-12T03:12:49+00:00",
+            "published-time": "2026-12-12T03:12:54+00:00"
         },
         {
             "name": "vimeo/psalm",
