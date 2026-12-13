@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phparkitect/compare/v26.7.106...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phparkitect/compare/v26.7.107...26.x)
+
+## [v26.7.107](https://github.com/valkyrjaio/phparkitect/compare/v26.7.106...v26.7.107) - 2026-12-12
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phparkitect-php/pull/449
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phparkitect-php/pull/450
 
 ## [v26.7.106](https://github.com/valkyrjaio/phparkitect/compare/v26.7.105...v26.7.106) - 2026-12-11
 
