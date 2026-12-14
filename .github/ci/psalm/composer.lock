@@ -3468,12 +3468,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "b887fdfb7c0cb494aa6ce73ef5430dffe6cfe212"
+                "reference": "6cee46ee9631194e227f53fe55327cbf32f5b5e5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/b887fdfb7c0cb494aa6ce73ef5430dffe6cfe212",
-                "reference": "b887fdfb7c0cb494aa6ce73ef5430dffe6cfe212",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/6cee46ee9631194e227f53fe55327cbf32f5b5e5",
+                "reference": "6cee46ee9631194e227f53fe55327cbf32f5b5e5",
                 "shasum": ""
             },
             "require": {
@@ -3486,7 +3486,7 @@
             },
             "conflict": {
                 "async-aws/sqs": "<2.9.0",
-                "filp/whoops": "<2.19.4",
+                "filp/whoops": "<2.19.5",
                 "firebase/php-jwt": "<7.3.0",
                 "google/cloud-pubsub": "<2.26.0",
                 "guzzlehttp/guzzle": "<7.18.0",
@@ -3504,7 +3504,7 @@
             },
             "require-dev": {
                 "async-aws/sqs": "^2.9.0",
-                "filp/whoops": "^2.19.4",
+                "filp/whoops": "^2.19.5",
                 "firebase/php-jwt": "^7.3.0",
                 "google/cloud-pubsub": "^2.26.0",
                 "guzzlehttp/guzzle": "^7.18.0",
@@ -3527,7 +3527,7 @@
                 "ext-pdo": "Required to use the default ORM adapter (*)",
                 "ext-redis": "Required to use the default Cache store (^4.0|^5.0).",
                 "ext-sodium": "Required to use the default Crypt adapters and/or JWT EdDSA Algorithm (*)",
-                "filp/whoops": "Required to use the default Throwable handler (^2.19.4)",
+                "filp/whoops": "Required to use the default Throwable handler (^2.19.5)",
                 "firebase/php-jwt": "Required to use the default Jwt adapter (^7.3.0)",
                 "google/cloud-pubsub": "Required to use the Pub/Sub Queue processor (^2.26.0).",
                 "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.18.0).",
@@ -3572,8 +3572,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-13T04:18:05+00:00",
-            "published-time": "2026-12-13T04:18:10+00:00"
+            "time": "2026-12-14T02:08:39+00:00",
+            "published-time": "2026-12-14T02:08:44+00:00"
         },
         {
             "name": "vimeo/psalm",
