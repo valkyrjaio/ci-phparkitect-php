@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3e279d0e0c0aedf733312c72217c083c",
+    "content-hash": "097372e424ca2c44ab42d850c665c7ed",
     "packages": [],
     "packages-dev": [
         {
@@ -3468,12 +3468,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "d701ff6366c44a98ea637753094609ed52c4c6b8"
+                "reference": "2a5812e0b11ba4d3c01dbb2ac6a189424570b64c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/d701ff6366c44a98ea637753094609ed52c4c6b8",
-                "reference": "d701ff6366c44a98ea637753094609ed52c4c6b8",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/2a5812e0b11ba4d3c01dbb2ac6a189424570b64c",
+                "reference": "2a5812e0b11ba4d3c01dbb2ac6a189424570b64c",
                 "shasum": ""
             },
             "require": {
@@ -3572,8 +3572,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-14T03:45:50+00:00",
-            "published-time": "2026-12-14T03:45:55+00:00"
+            "time": "2026-12-15T03:00:06+00:00",
+            "published-time": "2026-12-15T03:00:11+00:00"
         },
         {
             "name": "vimeo/psalm",
