@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3e279d0e0c0aedf733312c72217c083c",
+    "content-hash": "097372e424ca2c44ab42d850c665c7ed",
     "packages": [],
     "packages-dev": [
         {
@@ -914,16 +914,16 @@
         },
         {
             "name": "composer/semver",
-            "version": "3.6.0",
+            "version": "3.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/semver.git",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf"
+                "reference": "043e838aba4411bd027634927a363aede5cf6c0e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/semver/zipball/d92543b7ede9c4ec6b59853cefb061e39866d2cf",
-                "reference": "d92543b7ede9c4ec6b59853cefb061e39866d2cf",
+                "url": "https://api.github.com/repos/composer/semver/zipball/043e838aba4411bd027634927a363aede5cf6c0e",
+                "reference": "043e838aba4411bd027634927a363aede5cf6c0e",
                 "shasum": ""
             },
             "require": {
@@ -975,7 +975,7 @@
             "support": {
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/semver/issues",
-                "source": "https://github.com/composer/semver/tree/3.6.0"
+                "source": "https://github.com/composer/semver/tree/3.6.1"
             },
             "funding": [
                 {
@@ -987,8 +987,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-10-29T09:13:34+00:00",
-            "published-time": "2026-10-29T09:14:11+00:00"
+            "time": "2026-12-14T15:35:00+00:00",
+            "published-time": "2026-12-14T15:37:02+00:00"
         },
         {
             "name": "composer/xdebug-handler",
@@ -3416,16 +3416,16 @@
         },
         {
             "name": "valkyrja/ci-psalm",
-            "version": "v26.3.107",
+            "version": "v26.3.108",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-psalm-php.git",
-                "reference": "66bae1178845470e224d4447ba66840c1c265268"
+                "reference": "583018b5f19ee889e815d89600e2cb882de622f8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/66bae1178845470e224d4447ba66840c1c265268",
-                "reference": "66bae1178845470e224d4447ba66840c1c265268",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/583018b5f19ee889e815d89600e2cb882de622f8",
+                "reference": "583018b5f19ee889e815d89600e2cb882de622f8",
                 "shasum": ""
             },
             "require": {
@@ -3457,10 +3457,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-psalm-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.107"
+                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.108"
             },
-            "time": "2026-12-13T02:37:05+00:00",
-            "published-time": "2026-12-13T02:37:13+00:00"
+            "time": "2026-12-14T02:19:21+00:00",
+            "published-time": "2026-12-14T02:19:30+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -3468,12 +3468,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "6cee46ee9631194e227f53fe55327cbf32f5b5e5"
+                "reference": "21b0160f3ff12db6d0a505e737cadf908e55b864"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/6cee46ee9631194e227f53fe55327cbf32f5b5e5",
-                "reference": "6cee46ee9631194e227f53fe55327cbf32f5b5e5",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/21b0160f3ff12db6d0a505e737cadf908e55b864",
+                "reference": "21b0160f3ff12db6d0a505e737cadf908e55b864",
                 "shasum": ""
             },
             "require": {
@@ -3497,7 +3497,7 @@
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
                 "phpmailer/phpmailer": "<7.5.0",
-                "predis/predis": "<3.8.0",
+                "predis/predis": "<3.8.1",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.31.1",
                 "vonage/client-core": "<4.15.0"
@@ -3515,7 +3515,7 @@
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
                 "phpmailer/phpmailer": "^7.5.0",
-                "predis/predis": "^3.8.0",
+                "predis/predis": "^3.8.1",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.31.1",
                 "vonage/client-core": "^4.15.0"
@@ -3539,7 +3539,7 @@
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
                 "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
-                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.0).",
+                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.1).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
                 "twig/twig": "Required to use the Twig View engine (^3.31.1).",
@@ -3572,8 +3572,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-14T02:08:39+00:00",
-            "published-time": "2026-12-14T02:08:44+00:00"
+            "time": "2026-12-15T07:24:50+00:00",
+            "published-time": "2026-12-15T07:24:55+00:00"
         },
         {
             "name": "vimeo/psalm",
