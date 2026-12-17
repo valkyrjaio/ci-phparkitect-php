@@ -341,16 +341,16 @@
         },
         {
             "name": "valkyrja/ci-phpstan",
-            "version": "v26.3.107",
+            "version": "v26.3.108",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-phpstan-php.git",
-                "reference": "06ef4de022de354963bddc687ece5fbca359b424"
+                "reference": "98ff5ccdcb0c94da916a60c10fe34f9b887e23cf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-phpstan-php/zipball/06ef4de022de354963bddc687ece5fbca359b424",
-                "reference": "06ef4de022de354963bddc687ece5fbca359b424",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-phpstan-php/zipball/98ff5ccdcb0c94da916a60c10fe34f9b887e23cf",
+                "reference": "98ff5ccdcb0c94da916a60c10fe34f9b887e23cf",
                 "shasum": ""
             },
             "require": {
@@ -382,10 +382,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-phpstan-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-phpstan-php/tree/v26.3.107"
+                "source": "https://github.com/valkyrjaio/ci-phpstan-php/tree/v26.3.108"
             },
-            "time": "2026-12-15T08:13:21+00:00",
-            "published-time": "2026-12-15T08:13:43+00:00"
+            "time": "2026-12-16T20:09:36+00:00",
+            "published-time": "2026-12-16T20:09:52+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -393,12 +393,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "6f6ed7fcb8d496b446974ca0e7fe35f2680405e7"
+                "reference": "5a6f0226b45009748bb59d54e6071d19d03f673c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/6f6ed7fcb8d496b446974ca0e7fe35f2680405e7",
-                "reference": "6f6ed7fcb8d496b446974ca0e7fe35f2680405e7",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/5a6f0226b45009748bb59d54e6071d19d03f673c",
+                "reference": "5a6f0226b45009748bb59d54e6071d19d03f673c",
                 "shasum": ""
             },
             "require": {
@@ -497,8 +497,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-16T07:07:50+00:00",
-            "published-time": "2026-12-16T07:07:55+00:00"
+            "time": "2026-12-16T21:02:45+00:00",
+            "published-time": "2026-12-16T21:02:51+00:00"
         }
     ],
     "aliases": [],
