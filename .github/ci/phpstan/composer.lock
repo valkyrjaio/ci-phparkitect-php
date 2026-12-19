@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7869ad2cb55f042198d5952c2af12733",
+    "content-hash": "81f09103213674a55b68311a5b3dc6eb",
     "packages": [],
     "packages-dev": [
         {
@@ -393,12 +393,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "eae64ae74edfff86a43d4b96199c8db273da85d0"
+                "reference": "71be7d9a9e7ee1466d2cdb3a0e98f040f378596f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/eae64ae74edfff86a43d4b96199c8db273da85d0",
-                "reference": "eae64ae74edfff86a43d4b96199c8db273da85d0",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/71be7d9a9e7ee1466d2cdb3a0e98f040f378596f",
+                "reference": "71be7d9a9e7ee1466d2cdb3a0e98f040f378596f",
                 "shasum": ""
             },
             "require": {
@@ -422,7 +422,7 @@
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
                 "phpmailer/phpmailer": "<7.5.0",
-                "predis/predis": "<3.8.1",
+                "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.31.1",
                 "vonage/client-core": "<4.15.0"
@@ -440,7 +440,7 @@
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
                 "phpmailer/phpmailer": "^7.5.0",
-                "predis/predis": "^3.8.1",
+                "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.31.1",
                 "vonage/client-core": "^4.15.0"
@@ -464,7 +464,7 @@
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
                 "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
-                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.1).",
+                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
                 "twig/twig": "Required to use the Twig View engine (^3.31.1).",
@@ -497,8 +497,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-18T17:54:01+00:00",
-            "published-time": "2026-12-18T17:54:06+00:00"
+            "time": "2026-12-19T14:31:23+00:00",
+            "published-time": "2026-12-19T14:31:28+00:00"
         }
     ],
     "aliases": [],
