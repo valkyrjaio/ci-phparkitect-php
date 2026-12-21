@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "aec7d0de57584fa173e81b9f99372679",
+    "content-hash": "109cec7cce133611278b238b8b0fc617",
     "packages": [],
     "packages-dev": [
         {
@@ -3412,16 +3412,16 @@
         },
         {
             "name": "valkyrja/ci-psalm",
-            "version": "v26.3.113",
+            "version": "v26.3.114",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-psalm-php.git",
-                "reference": "80c66dd6a60ef29d3b39a6e600693746818ab5fb"
+                "reference": "6131995b71b128a967e65d2a6801aae6e6c1bbe2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/80c66dd6a60ef29d3b39a6e600693746818ab5fb",
-                "reference": "80c66dd6a60ef29d3b39a6e600693746818ab5fb",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/6131995b71b128a967e65d2a6801aae6e6c1bbe2",
+                "reference": "6131995b71b128a967e65d2a6801aae6e6c1bbe2",
                 "shasum": ""
             },
             "require": {
@@ -3453,10 +3453,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-psalm-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.113"
+                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.114"
             },
-            "time": "2026-12-19T16:09:30+00:00",
-            "published-time": "2026-12-19T16:10:48+00:00"
+            "time": "2026-12-20T15:58:39+00:00",
+            "published-time": "2026-12-20T15:58:48+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -3464,12 +3464,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "91a103229767b5348a56926468dfe04872e6ca3d"
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/91a103229767b5348a56926468dfe04872e6ca3d",
-                "reference": "91a103229767b5348a56926468dfe04872e6ca3d",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
                 "shasum": ""
             },
             "require": {
@@ -3568,8 +3568,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-20T13:42:07+00:00",
-            "published-time": "2026-12-20T13:42:13+00:00"
+            "time": "2026-12-20T17:12:57+00:00",
+            "published-time": "2026-12-20T17:13:02+00:00"
         },
         {
             "name": "vimeo/psalm",
