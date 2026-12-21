@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b921bedb6a3e5181f63ad0636aebd1db",
+    "content-hash": "aec7d0de57584fa173e81b9f99372679",
     "packages": [],
     "packages-dev": [
         {
@@ -2342,24 +2342,24 @@
         },
         {
             "name": "sebastian/diff",
-            "version": "9.0.1",
+            "version": "9.0.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/diff.git",
-                "reference": "a2df6626c1baf31d5a88674882a3072f151b5a26"
+                "reference": "c5e302c86672a6b553d10100c558553583dc22de"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/a2df6626c1baf31d5a88674882a3072f151b5a26",
-                "reference": "a2df6626c1baf31d5a88674882a3072f151b5a26",
+                "url": "https://api.github.com/repos/sebastianbergmann/diff/zipball/c5e302c86672a6b553d10100c558553583dc22de",
+                "reference": "c5e302c86672a6b553d10100c558553583dc22de",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4"
             },
             "require-dev": {
-                "phpunit/phpunit": "^13.3.1",
-                "symfony/process": "^7.4.17"
+                "phpunit/phpunit": "^13.5.4",
+                "symfony/process": "^7.4.27"
             },
             "type": "library",
             "extra": {
@@ -2397,7 +2397,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/diff/issues",
                 "security": "https://github.com/sebastianbergmann/diff/security/policy",
-                "source": "https://github.com/sebastianbergmann/diff/tree/9.0.1"
+                "source": "https://github.com/sebastianbergmann/diff/tree/9.0.2"
             },
             "funding": [
                 {
@@ -2411,14 +2411,10 @@
                 {
                     "url": "https://thanks.dev/u/gh/sebastianbergmann",
                     "type": "thanks_dev"
-                },
-                {
-                    "url": "https://tidelift.com/funding/github/packagist/sebastian/diff",
-                    "type": "tidelift"
                 }
             ],
-            "time": "2026-08-25T15:38:55+00:00",
-            "published-time": "2026-08-25T15:39:44+00:00"
+            "time": "2026-12-20T10:16:22+00:00",
+            "published-time": "2026-12-20T10:17:12+00:00"
         },
         {
             "name": "spatie/array-to-xml",
@@ -3416,16 +3412,16 @@
         },
         {
             "name": "valkyrja/ci-psalm",
-            "version": "v26.3.113",
+            "version": "v26.3.114",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-psalm-php.git",
-                "reference": "80c66dd6a60ef29d3b39a6e600693746818ab5fb"
+                "reference": "6131995b71b128a967e65d2a6801aae6e6c1bbe2"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/80c66dd6a60ef29d3b39a6e600693746818ab5fb",
-                "reference": "80c66dd6a60ef29d3b39a6e600693746818ab5fb",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/6131995b71b128a967e65d2a6801aae6e6c1bbe2",
+                "reference": "6131995b71b128a967e65d2a6801aae6e6c1bbe2",
                 "shasum": ""
             },
             "require": {
@@ -3457,10 +3453,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-psalm-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.113"
+                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.114"
             },
-            "time": "2026-12-19T16:09:30+00:00",
-            "published-time": "2026-12-19T16:10:48+00:00"
+            "time": "2026-12-20T15:58:39+00:00",
+            "published-time": "2026-12-20T15:58:48+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -3468,12 +3464,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "3dce74417238a36ea507d1433ee860f28bccb898"
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/3dce74417238a36ea507d1433ee860f28bccb898",
-                "reference": "3dce74417238a36ea507d1433ee860f28bccb898",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
+                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
                 "shasum": ""
             },
             "require": {
@@ -3499,7 +3495,7 @@
                 "phpmailer/phpmailer": "<7.5.0",
                 "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
-                "twig/twig": "<3.31.1",
+                "twig/twig": "<3.32.0",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
@@ -3517,7 +3513,7 @@
                 "phpmailer/phpmailer": "^7.5.0",
                 "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
-                "twig/twig": "^3.31.1",
+                "twig/twig": "^3.32.0",
                 "vonage/client-core": "^4.15.0"
             },
             "suggest": {
@@ -3542,7 +3538,7 @@
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
-                "twig/twig": "Required to use the Twig View engine (^3.31.1).",
+                "twig/twig": "Required to use the Twig View engine (^3.32.0).",
                 "vonage/client-core": "Required to use the default SMS adapter (^4.15.0)."
             },
             "default-branch": true,
@@ -3572,8 +3568,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-19T16:59:41+00:00",
-            "published-time": "2026-12-19T16:59:46+00:00"
+            "time": "2026-12-20T17:12:57+00:00",
+            "published-time": "2026-12-20T17:13:02+00:00"
         },
         {
             "name": "vimeo/psalm",
