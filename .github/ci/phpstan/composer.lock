@@ -9,11 +9,11 @@
     "packages-dev": [
         {
             "name": "phpstan/phpstan",
-            "version": "2.4.0",
+            "version": "2.4.1",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/ea68c21b4f16a6969196a8c663dcf58e7bae5504",
-                "reference": "ea68c21b4f16a6969196a8c663dcf58e7bae5504",
+                "url": "https://api.github.com/repos/phpstan/phpstan/zipball/bbf7021779e4d878e07921175373886dc8464944",
+                "reference": "bbf7021779e4d878e07921175373886dc8464944",
                 "shasum": ""
             },
             "require": {
@@ -69,8 +69,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-04T09:27:29+00:00",
-            "published-time": "2026-12-04T09:28:08+00:00"
+            "time": "2026-12-21T22:18:31+00:00",
+            "published-time": "2026-12-21T22:18:53+00:00"
         },
         {
             "name": "psr/container",
@@ -393,12 +393,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "9a40d0531864184ef3a33012933dc711aa274787"
+                "reference": "1a30f5c5ab053942cb8af3430531ba9664e0085f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/9a40d0531864184ef3a33012933dc711aa274787",
-                "reference": "9a40d0531864184ef3a33012933dc711aa274787",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/1a30f5c5ab053942cb8af3430531ba9664e0085f",
+                "reference": "1a30f5c5ab053942cb8af3430531ba9664e0085f",
                 "shasum": ""
             },
             "require": {
@@ -424,7 +424,7 @@
                 "phpmailer/phpmailer": "<7.5.0",
                 "predis/predis": "<3.8.2",
                 "pusher/pusher-php-server": "<7.3.0",
-                "twig/twig": "<3.32.0",
+                "twig/twig": "<3.32.1",
                 "vonage/client-core": "<4.15.0"
             },
             "require-dev": {
@@ -442,7 +442,7 @@
                 "phpmailer/phpmailer": "^7.5.0",
                 "predis/predis": "^3.8.2",
                 "pusher/pusher-php-server": "^7.3.0",
-                "twig/twig": "^3.32.0",
+                "twig/twig": "^3.32.1",
                 "vonage/client-core": "^4.15.0"
             },
             "suggest": {
@@ -467,7 +467,7 @@
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
-                "twig/twig": "Required to use the Twig View engine (^3.32.0).",
+                "twig/twig": "Required to use the Twig View engine (^3.32.1).",
                 "vonage/client-core": "Required to use the default SMS adapter (^4.15.0)."
             },
             "default-branch": true,
@@ -497,8 +497,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-20T17:12:57+00:00",
-            "published-time": "2026-12-20T17:13:02+00:00"
+            "time": "2026-12-21T21:05:31+00:00",
+            "published-time": "2026-12-21T21:05:38+00:00"
         }
     ],
     "aliases": [],
