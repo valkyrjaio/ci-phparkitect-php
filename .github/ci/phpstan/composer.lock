@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a7028aacb6b748df0d8232df2afda137",
+    "content-hash": "f7a17e8595d89feed33692d4b830c252",
     "packages": [],
     "packages-dev": [
         {
@@ -393,12 +393,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "f7fe4232964a93853039552fe7f3139810a380db"
+                "reference": "fbe7b9af9b946b134f3c7176aef8d7e9d0569715"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/f7fe4232964a93853039552fe7f3139810a380db",
-                "reference": "f7fe4232964a93853039552fe7f3139810a380db",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/fbe7b9af9b946b134f3c7176aef8d7e9d0569715",
+                "reference": "fbe7b9af9b946b134f3c7176aef8d7e9d0569715",
                 "shasum": ""
             },
             "require": {
@@ -497,8 +497,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-24T18:41:32+00:00",
-            "published-time": "2026-12-24T18:41:37+00:00"
+            "time": "2026-12-25T15:03:22+00:00",
+            "published-time": "2026-12-25T15:03:26+00:00"
         }
     ],
     "aliases": [],
