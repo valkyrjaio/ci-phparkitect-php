@@ -3413,21 +3413,21 @@
         },
         {
             "name": "valkyrja/ci-psalm",
-            "version": "v26.3.117",
+            "version": "v26.3.118",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-psalm-php.git",
-                "reference": "25a2006bf88707185f6487353a78217036930e55"
+                "reference": "586476efbdec43746a25be67e61df5780b042148"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/25a2006bf88707185f6487353a78217036930e55",
-                "reference": "25a2006bf88707185f6487353a78217036930e55",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/586476efbdec43746a25be67e61df5780b042148",
+                "reference": "586476efbdec43746a25be67e61df5780b042148",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.27",
-                "vimeo/psalm": "^6.22.0"
+                "vimeo/psalm": "^6.22.1"
             },
             "type": "project",
             "autoload": {
@@ -3454,10 +3454,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-psalm-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.117"
+                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.118"
             },
-            "time": "2026-12-25T17:31:25+00:00",
-            "published-time": "2026-12-25T17:32:40+00:00"
+            "time": "2026-12-26T16:52:48+00:00",
+            "published-time": "2026-12-26T16:54:12+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -3465,12 +3465,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "a50944b61c3d7dc2aa9214e65125d1ecb5997da1"
+                "reference": "07f1af153aeeaa0e273a91e17fa79ec7d36056fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/a50944b61c3d7dc2aa9214e65125d1ecb5997da1",
-                "reference": "a50944b61c3d7dc2aa9214e65125d1ecb5997da1",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/07f1af153aeeaa0e273a91e17fa79ec7d36056fd",
+                "reference": "07f1af153aeeaa0e273a91e17fa79ec7d36056fd",
                 "shasum": ""
             },
             "require": {
@@ -3486,7 +3486,7 @@
                 "filp/whoops": "<2.19.5",
                 "firebase/php-jwt": "<7.3.1",
                 "google/cloud-pubsub": "<2.26.0",
-                "guzzlehttp/guzzle": "<7.19.1",
+                "guzzlehttp/guzzle": "<7.19.2",
                 "league/flysystem": "<3.36.0",
                 "league/flysystem-aws-s3-v3": "<3.35.3",
                 "mailgun/mailgun-php": "<4.5.3",
@@ -3504,7 +3504,7 @@
                 "filp/whoops": "^2.19.5",
                 "firebase/php-jwt": "^7.3.1",
                 "google/cloud-pubsub": "^2.26.0",
-                "guzzlehttp/guzzle": "^7.19.1",
+                "guzzlehttp/guzzle": "^7.19.2",
                 "league/flysystem": "^3.36.0",
                 "league/flysystem-aws-s3-v3": "^3.35.3",
                 "mailgun/mailgun-php": "^4.5.3",
@@ -3527,7 +3527,7 @@
                 "filp/whoops": "Required to use the default Throwable handler (^2.19.5)",
                 "firebase/php-jwt": "Required to use the default Jwt adapter (^7.3.1)",
                 "google/cloud-pubsub": "Required to use the Pub/Sub Queue processor (^2.26.0).",
-                "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.19.1).",
+                "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.19.2).",
                 "league/flysystem": "Required to use the default Filesystem adapter (^3.36.0).",
                 "league/flysystem-aws-s3-v3": "Required to use the s3 Filesystem adapter (^3.35.3)",
                 "mailgun/mailgun-php": "Required to use the Mailgun Mail adapter (^4.5.3).",
@@ -3569,21 +3569,21 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-26T15:50:32+00:00",
-            "published-time": "2026-12-26T15:50:37+00:00"
+            "time": "2026-12-26T17:41:47+00:00",
+            "published-time": "2026-12-26T17:41:52+00:00"
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.22.1",
+            "version": "6.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "aef74d66a37ca5c5c1076bd0255d9953e4c207c4"
+                "reference": "3cf06aee608c504994dddf68928a756876987da5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/aef74d66a37ca5c5c1076bd0255d9953e4c207c4",
-                "reference": "aef74d66a37ca5c5c1076bd0255d9953e4c207c4",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/3cf06aee608c504994dddf68928a756876987da5",
+                "reference": "3cf06aee608c504994dddf68928a756876987da5",
                 "shasum": ""
             },
             "require": {
@@ -3688,8 +3688,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-26T11:55:14+00:00",
-            "published-time": "2026-12-26T12:30:08+00:00"
+            "time": "2026-12-26T23:04:48+00:00",
+            "published-time": "2026-12-27T00:44:04+00:00"
         },
         {
             "name": "webmozart/assert",
