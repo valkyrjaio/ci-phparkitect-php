@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "64f18e01c3a4f9b9aa45075a470d11ab",
+    "content-hash": "3f955582d7439cacdd528bdab9edb972",
     "packages": [],
     "packages-dev": [
         {
@@ -1840,16 +1840,16 @@
         },
         {
             "name": "phpdocumentor/type-resolver",
-            "version": "2.1.0",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpDocumentor/TypeResolver.git",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769"
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/dbe2133bb23e2e33a6834f4ed417f24a1b167769",
-                "reference": "dbe2133bb23e2e33a6834f4ed417f24a1b167769",
+                "url": "https://api.github.com/repos/phpDocumentor/TypeResolver/zipball/9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
+                "reference": "9c80abdc54a571f4d7ab5edd7a9e54115a2568f6",
                 "shasum": ""
             },
             "require": {
@@ -1892,10 +1892,10 @@
             "description": "A PSR-5 based resolver of Class names, Types and Structural Element Names",
             "support": {
                 "issues": "https://github.com/phpDocumentor/TypeResolver/issues",
-                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.0"
+                "source": "https://github.com/phpDocumentor/TypeResolver/tree/2.1.1"
             },
-            "time": "2026-09-27T19:32:54+00:00",
-            "published-time": "2026-09-28T18:39:55+00:00"
+            "time": "2026-12-26T11:57:00+00:00",
+            "published-time": "2026-12-26T11:58:31+00:00"
         },
         {
             "name": "phpstan/phpdoc-parser",
@@ -3413,21 +3413,21 @@
         },
         {
             "name": "valkyrja/ci-psalm",
-            "version": "v26.3.117",
+            "version": "v26.3.118",
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/ci-psalm-php.git",
-                "reference": "25a2006bf88707185f6487353a78217036930e55"
+                "reference": "586476efbdec43746a25be67e61df5780b042148"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/25a2006bf88707185f6487353a78217036930e55",
-                "reference": "25a2006bf88707185f6487353a78217036930e55",
+                "url": "https://api.github.com/repos/valkyrjaio/ci-psalm-php/zipball/586476efbdec43746a25be67e61df5780b042148",
+                "reference": "586476efbdec43746a25be67e61df5780b042148",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4.27",
-                "vimeo/psalm": "^6.22.0"
+                "vimeo/psalm": "^6.22.1"
             },
             "type": "project",
             "autoload": {
@@ -3454,10 +3454,10 @@
             ],
             "support": {
                 "issues": "https://github.com/valkyrjaio/ci-psalm-php/issues",
-                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.117"
+                "source": "https://github.com/valkyrjaio/ci-psalm-php/tree/v26.3.118"
             },
-            "time": "2026-12-25T17:31:25+00:00",
-            "published-time": "2026-12-25T17:32:40+00:00"
+            "time": "2026-12-26T16:52:48+00:00",
+            "published-time": "2026-12-26T16:54:12+00:00"
         },
         {
             "name": "valkyrja/valkyrja",
@@ -3465,12 +3465,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "344cb1dcf41d0dfb9979af909dba89c9c0d05e49"
+                "reference": "07f1af153aeeaa0e273a91e17fa79ec7d36056fd"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/344cb1dcf41d0dfb9979af909dba89c9c0d05e49",
-                "reference": "344cb1dcf41d0dfb9979af909dba89c9c0d05e49",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/07f1af153aeeaa0e273a91e17fa79ec7d36056fd",
+                "reference": "07f1af153aeeaa0e273a91e17fa79ec7d36056fd",
                 "shasum": ""
             },
             "require": {
@@ -3486,7 +3486,7 @@
                 "filp/whoops": "<2.19.5",
                 "firebase/php-jwt": "<7.3.1",
                 "google/cloud-pubsub": "<2.26.0",
-                "guzzlehttp/guzzle": "<7.19.1",
+                "guzzlehttp/guzzle": "<7.19.2",
                 "league/flysystem": "<3.36.0",
                 "league/flysystem-aws-s3-v3": "<3.35.3",
                 "mailgun/mailgun-php": "<4.5.3",
@@ -3504,7 +3504,7 @@
                 "filp/whoops": "^2.19.5",
                 "firebase/php-jwt": "^7.3.1",
                 "google/cloud-pubsub": "^2.26.0",
-                "guzzlehttp/guzzle": "^7.19.1",
+                "guzzlehttp/guzzle": "^7.19.2",
                 "league/flysystem": "^3.36.0",
                 "league/flysystem-aws-s3-v3": "^3.35.3",
                 "mailgun/mailgun-php": "^4.5.3",
@@ -3527,7 +3527,7 @@
                 "filp/whoops": "Required to use the default Throwable handler (^2.19.5)",
                 "firebase/php-jwt": "Required to use the default Jwt adapter (^7.3.1)",
                 "google/cloud-pubsub": "Required to use the Pub/Sub Queue processor (^2.26.0).",
-                "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.19.1).",
+                "guzzlehttp/guzzle": "Required to use the default Client adapter (^7.19.2).",
                 "league/flysystem": "Required to use the default Filesystem adapter (^3.36.0).",
                 "league/flysystem-aws-s3-v3": "Required to use the s3 Filesystem adapter (^3.35.3)",
                 "mailgun/mailgun-php": "Required to use the Mailgun Mail adapter (^4.5.3).",
@@ -3569,21 +3569,21 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-25T18:42:17+00:00",
-            "published-time": "2026-12-25T18:42:22+00:00"
+            "time": "2026-12-26T17:41:47+00:00",
+            "published-time": "2026-12-26T17:41:52+00:00"
         },
         {
             "name": "vimeo/psalm",
-            "version": "6.22.0",
+            "version": "6.23.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/vimeo/psalm.git",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee"
+                "reference": "3cf06aee608c504994dddf68928a756876987da5"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/vimeo/psalm/zipball/9466be608a27921d637c5c743d73574926c65bee",
-                "reference": "9466be608a27921d637c5c743d73574926c65bee",
+                "url": "https://api.github.com/repos/vimeo/psalm/zipball/3cf06aee608c504994dddf68928a756876987da5",
+                "reference": "3cf06aee608c504994dddf68928a756876987da5",
                 "shasum": ""
             },
             "require": {
@@ -3628,7 +3628,7 @@
                 "php-parallel-lint/php-parallel-lint": "^1.2",
                 "phpstan/phpdoc-parser": "^1.6",
                 "phpunit/phpunit": "^9.6",
-                "psalm/plugin-mockery": "^1.1",
+                "psalm/plugin-mockery": "^1.1 <1.4",
                 "psalm/plugin-phpunit": "^0.19",
                 "slevomat/coding-standard": "^8.4",
                 "squizlabs/php_codesniffer": "^3.6",
@@ -3688,8 +3688,8 @@
                 "issues": "https://github.com/vimeo/psalm/issues",
                 "source": "https://github.com/vimeo/psalm"
             },
-            "time": "2026-12-23T17:32:28+00:00",
-            "published-time": "2026-12-23T18:30:10+00:00"
+            "time": "2026-12-26T23:04:48+00:00",
+            "published-time": "2026-12-27T00:44:04+00:00"
         },
         {
             "name": "webmozart/assert",
