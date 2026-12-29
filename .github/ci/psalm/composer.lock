@@ -3465,12 +3465,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "e1eb07951c7f2fbd0e075ec5af239794a61720fd"
+                "reference": "abf8fad5a29adc602c613488e1bfc5b530391748"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/e1eb07951c7f2fbd0e075ec5af239794a61720fd",
-                "reference": "e1eb07951c7f2fbd0e075ec5af239794a61720fd",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/abf8fad5a29adc602c613488e1bfc5b530391748",
+                "reference": "abf8fad5a29adc602c613488e1bfc5b530391748",
                 "shasum": ""
             },
             "require": {
@@ -3494,7 +3494,7 @@
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
                 "phpmailer/phpmailer": "<7.5.0",
-                "predis/predis": "<3.8.2",
+                "predis/predis": "<3.9.0",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.32.1",
                 "vonage/client-core": "<4.15.0"
@@ -3512,7 +3512,7 @@
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
                 "phpmailer/phpmailer": "^7.5.0",
-                "predis/predis": "^3.8.2",
+                "predis/predis": "^3.9.0",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.32.1",
                 "vonage/client-core": "^4.15.0"
@@ -3536,7 +3536,7 @@
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
                 "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
-                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.8.2).",
+                "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.9.0).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
                 "twig/twig": "Required to use the Twig View engine (^3.32.1).",
@@ -3569,8 +3569,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-27T18:04:24+00:00",
-            "published-time": "2026-12-27T18:04:30+00:00"
+            "time": "2026-12-28T22:53:33+00:00",
+            "published-time": "2026-12-28T22:53:39+00:00"
         },
         {
             "name": "vimeo/psalm",
