@@ -393,12 +393,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "abf8fad5a29adc602c613488e1bfc5b530391748"
+                "reference": "bd4ea1c0c3167551864a130cbfa17388d937edf8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/abf8fad5a29adc602c613488e1bfc5b530391748",
-                "reference": "abf8fad5a29adc602c613488e1bfc5b530391748",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/bd4ea1c0c3167551864a130cbfa17388d937edf8",
+                "reference": "bd4ea1c0c3167551864a130cbfa17388d937edf8",
                 "shasum": ""
             },
             "require": {
@@ -421,7 +421,7 @@
                 "monolog/monolog": "<3.14.0",
                 "pda/pheanstalk": "<8.0.2",
                 "php-amqplib/php-amqplib": "<3.8.0",
-                "phpmailer/phpmailer": "<7.5.0",
+                "phpmailer/phpmailer": "<7.5.2",
                 "predis/predis": "<3.9.0",
                 "pusher/pusher-php-server": "<7.3.0",
                 "twig/twig": "<3.32.1",
@@ -439,7 +439,7 @@
                 "monolog/monolog": "^3.14.0",
                 "pda/pheanstalk": "^8.0.2",
                 "php-amqplib/php-amqplib": "^3.8.0",
-                "phpmailer/phpmailer": "^7.5.0",
+                "phpmailer/phpmailer": "^7.5.2",
                 "predis/predis": "^3.9.0",
                 "pusher/pusher-php-server": "^7.3.0",
                 "twig/twig": "^3.32.1",
@@ -463,7 +463,7 @@
                 "openswoole/core": "Required to use the OpenSwoole worker entry point (^26.2.0).",
                 "pda/pheanstalk": "Required to use the beanstalkd Queue processor (^8.0.2).",
                 "php-amqplib/php-amqplib": "Required to use the AMQP Queue processor (^3.8.0).",
-                "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.0).",
+                "phpmailer/phpmailer": "Required to use the default Mail adapter (^7.5.2).",
                 "predis/predis": "Required to use the Redis Cache store and the Redis queue client (^3.9.0).",
                 "pusher/pusher-php-server": "Required to use the Pusher Broadcast adapter (^7.3.0).",
                 "spiral/roadrunner-http": "Required to use the RoadRunner worker entry point (^4.1.0).",
@@ -497,8 +497,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2026-12-28T22:53:33+00:00",
-            "published-time": "2026-12-28T22:53:39+00:00"
+            "time": "2026-12-29T13:51:48+00:00",
+            "published-time": "2026-12-29T13:51:54+00:00"
         }
     ],
     "aliases": [],
