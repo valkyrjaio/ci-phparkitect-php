@@ -101,6 +101,9 @@ All classes must not contain an `@author` docblock annotation.
 | `HttpRouteProviderContract` | `*RouteProvider`     | `*Provider\` |
 | All classes in `*Provider\` | `*Provider` suffix   | —            |
 
+The rules match a `ComponentProviderContract` in any
+`*\Application\Provider\Contract\` namespace.
+
 #### Factories
 
 | Rule                                                | Constraint                                |

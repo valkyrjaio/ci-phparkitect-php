@@ -35,7 +35,6 @@ use Arkitect\Rules\Rule;
 use Attribute;
 use Closure;
 use Throwable;
-use Valkyrja\Application\Provider\Contract\ComponentProviderContract;
 use Valkyrja\Arkitect\Expression\ForClasses\HaveNameContainingComponent;
 use Valkyrja\Arkitect\Expression\ForClasses\NotHaveAttribute;
 use Valkyrja\Cli\Routing\Provider\Contract\CliRouteProviderContract;
@@ -48,6 +47,14 @@ use Valkyrja\Type\Model\Abstract\Model;
 
 class Rules
 {
+    /**
+     * A pattern, because Implement reads only the interfaces that a class names itself. A contract that
+     * extends the shared component provider contract would otherwise escape the rules.
+     *
+     * @var non-empty-string
+     */
+    protected const string COMPONENT_PROVIDER_CONTRACT = '*\\Application\\Provider\\Contract\\ComponentProviderContract';
+
     /**
      * @return Closure(Config): void
      */
@@ -110,13 +117,13 @@ class Rules
                 ->because('All service providers should exist in an appropriate namespace');
 
             $srcRules[] = Rule::allClasses()
-                ->that(new Implement(ComponentProviderContract::class))
+                ->that(new Implement(self::COMPONENT_PROVIDER_CONTRACT))
                 ->andThat(new NotHaveNameMatching('*Contract'))
                 ->should(new HaveNameMatching('*ComponentProvider'))
                 ->because('All component providers should be named appropriately');
 
             $srcRules[] = Rule::allClasses()
-                ->that(new Implement(ComponentProviderContract::class))
+                ->that(new Implement(self::COMPONENT_PROVIDER_CONTRACT))
                 ->andThat(new NotHaveNameMatching('*Contract'))
                 ->should(new ResideInOneOfTheseNamespaces('*Provider\\'))
                 ->because('All component providers should exist in an appropriate namespace');
