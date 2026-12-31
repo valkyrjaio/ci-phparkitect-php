@@ -16,8 +16,10 @@ use Arkitect\Analyzer\ClassDescriptionBuilder;
 use Arkitect\CLI\Config;
 use Arkitect\Rules\Violations;
 use PHPUnit\Framework\Attributes\DataProvider;
+use Valkyrja\Application\Provider\Contract\ComponentProviderContract;
 use Valkyrja\Arkitect\Rules;
 use Valkyrja\Arkitect\Tests\Abstract\ArkitectTestCase;
+use Valkyrja\Container\Provider\Contract\ServiceProviderContract;
 
 use function str_contains;
 
@@ -35,7 +37,7 @@ final class RulesTest extends ArkitectTestCase
     public static function provideComponentProviderContracts(): array
     {
         return [
-            'shared' => ['contract' => 'Valkyrja\\Application\\Provider\\Contract\\ComponentProviderContract'],
+            'shared' => ['contract' => ComponentProviderContract::class],
             'http'   => ['contract' => 'Valkyrja\\Http\\Application\\Provider\\Contract\\ComponentProviderContract'],
             'cli'    => ['contract' => 'Valkyrja\\Cli\\Application\\Provider\\Contract\\ComponentProviderContract'],
             'grpc'   => ['contract' => 'Valkyrja\\Grpc\\Application\\Provider\\Contract\\ComponentProviderContract'],
@@ -49,7 +51,7 @@ final class RulesTest extends ArkitectTestCase
     public static function provideOtherContracts(): array
     {
         return [
-            'service provider'            => ['contract' => 'Valkyrja\\Container\\Provider\\Contract\\ServiceProviderContract'],
+            'service provider'            => ['contract' => ServiceProviderContract::class],
             'outside an Application'      => ['contract' => 'Acme\\Plugin\\Contract\\ComponentProviderContract'],
             'segment ends in Application' => ['contract' => 'App\\MyApplication\\Provider\\Contract\\ComponentProviderContract'],
         ];
