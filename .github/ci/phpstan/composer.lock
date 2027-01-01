@@ -393,12 +393,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/valkyrjaio/valkyrja-php.git",
-                "reference": "5d96613a0e0962bd7a3f1a46d5bd33798fccfe1e"
+                "reference": "16e00c0ceebf985c8b30278e38280f7642796488"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/5d96613a0e0962bd7a3f1a46d5bd33798fccfe1e",
-                "reference": "5d96613a0e0962bd7a3f1a46d5bd33798fccfe1e",
+                "url": "https://api.github.com/repos/valkyrjaio/valkyrja-php/zipball/16e00c0ceebf985c8b30278e38280f7642796488",
+                "reference": "16e00c0ceebf985c8b30278e38280f7642796488",
                 "shasum": ""
             },
             "require": {
@@ -497,8 +497,8 @@
                 "issues": "https://github.com/valkyrjaio/valkyrja-php/issues",
                 "source": "https://github.com/valkyrjaio/valkyrja-php/tree/26.x"
             },
-            "time": "2027-01-01T08:45:21+00:00",
-            "published-time": "2027-01-01T08:45:26+00:00"
+            "time": "2027-01-01T18:16:25+00:00",
+            "published-time": "2027-01-01T18:18:53+00:00"
         }
     ],
     "aliases": [],
