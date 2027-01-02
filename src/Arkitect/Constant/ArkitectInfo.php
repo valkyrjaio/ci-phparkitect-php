@@ -19,12 +19,12 @@ final class ArkitectInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.7.123';
+    public const string VERSION = '26.7.124';
 
     /**
      * The Arkitect package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'January 1 2027 11:41:00 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'January 2 2027 10:17:56 MST';
 }
